@@ -38,7 +38,7 @@ ASTF-YOLO/
 ```
 
 ## 🛠️ Installation
-No experience needed. Follow the steps in order (Python 3.9 or newer is required).
+Follow the steps in order (Python 3.9 or newer is required).
 
 **1. Get the code**
 ```bash
@@ -107,9 +107,14 @@ The source of the **ASTF module** (`astf_yolo/astf.py`) will be released after t
 placeholder, so configurations that contain ASTF cannot be built yet.
 
 ## 🙏 Acknowledgements
-Built on [Ultralytics](https://github.com/ultralytics/ultralytics) (AGPL-3.0). `DySample` follows the
-[official implementation](https://github.com/tiny-smart/dysample) (Liu et al., ICCV 2023); GhostNetV2 follows Tang et al., NeurIPS 2022.
-The code in this repository is released under the MIT licence.
+We sincerely thank the following projects and authors, whose work made our work possible:
+
+- **[Ultralytics](https://github.com/ultralytics/ultralytics)** for the YOLO11 framework (AGPL-3.0) that this work builds on.
+- **[DySample](https://github.com/tiny-smart/dysample)** (Liu et al., ICCV 2023) for the dynamic upsampler, which our `DySample` module follows.
+- **GhostNetV2** (Tang et al., NeurIPS 2022) for the Ghost module with long-range attention.
+- **[TT100K](https://cg.cs.tsinghua.edu.cn/traffic-sign/)** (Zhu et al., CVPR 2016) for the traffic sign dataset.
+
+The code in this repository is released under the MIT licence. Ultralytics and the original implementations remain under their own licences.
 
 ## 📖 Citation
 Citation details will be added after publication.
