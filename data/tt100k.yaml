@@ -1,0 +1,18 @@
+# Dataset definition (YOLO format). Edit `path` to the folder that contains images/{train,val,test} and labels/{train,val,test}.
+# See tools/prepare_tt100k.py for converting the original TT100K annotations.
+path: datasets/tt100k
+train: images/train
+val: images/val
+test: images/test
+nc: 10
+names:
+  0: hump
+  1: no entry
+  2: no overtaking
+  3: no stopping
+  4: no u turn
+  5: parking
+  6: roadwork
+  7: roundabout
+  8: speed limit 40
+  9: stop
