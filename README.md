@@ -1,6 +1,6 @@
 # ASTF-YOLO
 
-Code for **"Seeing the Small Signs: A Detail-Aware Adaptive Fusion Network for Small Traffic Sign Detection"**.
+**Seeing the Small Signs: A Detail-Aware Adaptive Fusion Network for Small Traffic Sign Detection**
 
 ASTF-YOLO is built on YOLO11s. It uses GhostNetV2 blocks in the backbone, DySample for neck upsampling, an additional
 P2 (160×160) detection branch, and the **Adaptive Small-Target Fusion (ASTF)** module, which merges the deep and shallow
