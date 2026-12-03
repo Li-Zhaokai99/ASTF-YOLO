@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.idea/
+.vscode/
+runs/
+datasets/
+weights/
+*.pt
+*.cache
+dataset_stats/
+table5_results.*
